@@ -1,0 +1,2 @@
+REFRESH MATERIALIZED VIEW CONCURRENTLY mart.mv_monthly_category_sales;
+REFRESH MATERIALIZED VIEW CONCURRENTLY mart.mv_customer_segment_sales;

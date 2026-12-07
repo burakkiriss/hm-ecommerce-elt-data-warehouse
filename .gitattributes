@@ -1,0 +1,4 @@
+﻿*.sql linguist-detectable=true
+*.ktr linguist-vendored
+*.kjb linguist-vendored
+*.pbix binary

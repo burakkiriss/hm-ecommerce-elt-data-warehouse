@@ -1,0 +1,13 @@
+﻿# Ham ve gunluk CSV veri setleri (Kaggle uzerinden indirilir)
+data/
+
+# Pentaho gecici ve log dosyalari
+*.log
+*.tmp
+pentaho/*.bak
+
+# Isletim sistemi ve editor dosyalari
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
